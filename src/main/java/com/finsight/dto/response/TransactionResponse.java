@@ -14,7 +14,6 @@ public record TransactionResponse(
         TransactionType transactionType,
         TransactionCategory category,
         BigDecimal amount,
-        String currency,
         String description,
         LocalDate transactionDate,
         LocalDateTime createdAt,

@@ -35,9 +35,6 @@ public class FinancialTransaction {
     @Column(nullable = false, precision = 19, scale = 2)
     private BigDecimal amount;
 
-    @Column(nullable = false, length = 3)
-    private String currency = "INR";
-
     @Column(length = 500)
     private String description;
 
@@ -113,9 +110,6 @@ public class FinancialTransaction {
         this.amount = amount;
     }
 
-    public String getCurrency() { return currency; }
-
-    public void setCurrency(String currency) { this.currency = currency; }
 
     public LocalDateTime getCreatedAt() {
         return createdAt;

@@ -357,7 +357,6 @@ public class TransactionService {
                 transaction.getTransactionType(),
                 transaction.getCategory(),
                 transaction.getAmount(),
-                transaction.getCurrency(),
                 transaction.getDescription(),
                 transaction.getTransactionDate(),
                 transaction.getCreatedAt(),
