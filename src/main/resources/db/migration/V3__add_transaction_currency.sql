@@ -1,0 +1,2 @@
+ALTER TABLE financial_transactions
+    ADD COLUMN IF NOT EXISTS currency VARCHAR(3) NOT NULL DEFAULT 'INR';
